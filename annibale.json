@@ -1,5 +1,21 @@
 [
  {
+  "datetime": 1798532669,
+  "version": "17.2",
+  "files": [
+   {
+    "filename": "PixelOS_annibale-17.2-20261229-0824.zip",
+    "url": "https://sourceforge.net/projects/pixelos-annibale/files/seventeen/20261229-0824/PixelOS_annibale-17.2-20261229-0824.zip/download",
+    "size": 5310946048,
+    "sha256": "305602afe383001986984c9e894520151e1debc299e08cab7cb36eb71f6da128",
+    "os_patch_level": "2026-12-05",
+    "os_sdk_level": 37,
+    "ota_property_files": "payload_metadata.bin:4847:72588,payload.bin:4847:5310937713,payload_properties.txt:5310942618:155,apex_info.pb:2244:1545,care_map.pb:3836:944,metadata:69:684,metadata.pb:821:1375",
+    "type": "full"
+   }
+  ]
+ },
+ {
   "datetime": 1795779532,
   "version": "17.0",
   "files": [
